@@ -31,11 +31,11 @@
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [代码写完以后，CI/CD 在忙什么？](https://4evour.github.io/blog/ci-cd-introduction/)
+- [后端八股总结 · 分布式系统篇](https://4evour.github.io/blog/distributed-systems-interview-notes/)
+- [大厂开发流程入门](https://4evour.github.io/blog/team-development-workflow/)
 - [27 届双非计科：1500 次招呼后，我结束了第一段 AI 实习](https://4evour.github.io/blog/ai-internship-review/)
-- [后端八股总结 · 消息队列篇](https://4evour.github.io/blog/message-queue-interview-notes/)
-- [从寄存器到协程：把进程、线程、协程从底层推导一遍](https://4evour.github.io/blog/process-thread-coroutine/)
-- [RAG 进阶 · 新一代架构](https://4evour.github.io/blog/rag-advanced-architecture/)
-- [RAG 入门 · 一篇搞懂](https://4evour.github.io/blog/rag-introduction/)<!-- BLOG-POST-LIST:END -->
+- [后端八股总结 · 消息队列篇](https://4evour.github.io/blog/message-queue-interview-notes/)<!-- BLOG-POST-LIST:END -->
 
 ## Contributions
 
